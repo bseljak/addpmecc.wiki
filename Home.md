@@ -1,4 +1,4 @@
-ADDPMECC
+# ADDPMECC
 
 SAMA5Dx and some AT91SAM9 devices require PMECC configuration block in first sector of boot flash memory to enable hardware PMECC.
 
